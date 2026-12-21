@@ -1,0 +1,328 @@
+/* Keep padding and borders inside declared element widths */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fb;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+.site-header {
+  background-color: #17325c;
+  color: #ffffff;
+  padding: 18px 20px;
+}
+
+.header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  display: block;
+  border-radius: 8px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #d9e2ec;
+}
+
+.site-nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 16px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #9fb3c8;
+  border-radius: 4px;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  background-color: #ffffff;
+  color: #17325c;
+}
+
+main {
+  max-width: 1080px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+.hero {
+  background-color: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-text {
+  padding: 24px;
+}
+
+.hero-text h2 {
+  margin-top: 0;
+  color: #17325c;
+}
+
+.event-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.detail-item {
+  background-color: #eef3f9;
+  border: 1px solid #cbd2d9;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.detail-item strong {
+  display: block;
+  color: #17325c;
+  margin-bottom: 4px;
+}
+
+.content-section {
+  background-color: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.content-section h2 {
+  margin-top: 0;
+  color: #17325c;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.schedule-table th,
+.schedule-table td {
+  border: 1px solid #cbd2d9;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.schedule-table th {
+  background-color: #17325c;
+  color: #ffffff;
+}
+
+/* Keep time values on a single clean line on narrow screens */
+.schedule-table td:first-child {
+  white-space: nowrap;
+  font-weight: bold;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.practicals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.practical-card {
+  background-color: #eef3f9;
+  border: 1px solid #cbd2d9;
+  border-radius: 6px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.practical-card:hover {
+  border-color: #17325c;
+  background-color: #f8fbff;
+}
+
+.practical-card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #17325c;
+}
+
+.practical-card p {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.practical-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 14px;
+  background-color: #17325c;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.practical-btn:hover,
+.practical-btn:focus-visible {
+  background-color: #244a85;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.contact-card {
+  background-color: #eef3f9;
+  border: 1px solid #cbd2d9;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.contact-card h3 {
+  margin-top: 0;
+  color: #17325c;
+}
+
+.contact-card a {
+  color: #0b5394;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+.site-footer {
+  background-color: #d9e2ec;
+  color: #334e68;
+  text-align: center;
+  padding: 18px 20px;
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
+
+.site-footer a {
+  color: #17325c;
+  font-weight: bold;
+}
+
+/* Tablet adjustments */
+@media (max-width: 900px) {
+  main {
+    padding: 0 16px;
+  }
+
+  .hero-text,
+  .content-section {
+    padding: 20px;
+  }
+}
+
+/* Stack multi-column sections vertically and make nav full-width on mobile */
+@media (max-width: 680px) {
+  .site-header {
+    padding: 16px;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .brand h1 {
+    font-size: 1.35rem;
+  }
+
+  .site-nav {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .site-nav a {
+    flex: 1;
+    text-align: center;
+    padding: 10px 8px;
+    font-size: 0.95rem;
+  }
+
+  main {
+    margin: 16px auto;
+    padding: 0 12px;
+  }
+
+  .event-details,
+  .practicals-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text,
+  .content-section {
+    padding: 16px;
+  }
+
+  .schedule-table th,
+  .schedule-table td {
+    padding: 8px 10px;
+    font-size: 0.92rem;
+  }
+}
