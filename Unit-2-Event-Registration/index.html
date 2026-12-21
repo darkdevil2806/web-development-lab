@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Event Registration - TechSpark 2027</title>
+  <style>
+    /* Basic styling to keep the form neat and readable on desktop and mobile */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      color: #222222;
+      margin: 0;
+      padding: 24px 16px;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 540px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 28px;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      overflow-wrap: break-word;
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #1f3a5f;
+      font-size: 1.6rem;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"] {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid #b8c2cc;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    fieldset {
+      border: 1px solid #b8c2cc;
+      border-radius: 4px;
+      padding: 12px;
+      margin: 0 0 16px 0;
+    }
+
+    legend {
+      font-weight: bold;
+      padding: 0 6px;
+    }
+
+    .option-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .option-row label {
+      font-weight: normal;
+      margin-bottom: 0;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    button {
+      flex: 1;
+      min-height: 44px;
+      padding: 10px 18px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.92;
+    }
+
+    button[type="submit"] {
+      background-color: #1f3a5f;
+      color: #ffffff;
+    }
+
+    button[type="reset"] {
+      background-color: #e2e6ea;
+      color: #222222;
+    }
+
+    .hint {
+      color: #555555;
+      font-size: 0.85rem;
+      display: block;
+      margin-top: 4px;
+    }
+
+    /* Mobile adjustments for narrow phone screens */
+    @media (max-width: 480px) {
+      body {
+        padding: 12px;
+      }
+
+      .container {
+        padding: 18px;
+      }
+
+      h1 {
+        font-size: 1.35rem;
+      }
+
+      .buttons {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Purpose: Online registration form for a sample college event using HTML5 inputs and built-in validation. -->
+  <div class="container">
+    <h1>TechSpark 2027 Registration</h1>
+    <p>
+      Register below for our annual college tech fest, featuring coding contests,
+      robotics demos, and beginner-friendly web workshops. All fields marked with * are required.
+    </p>
+
+    <form id="registrationForm" action="#" method="get">
+      <div class="field">
+        <label for="fullName">Participant Name *</label>
+        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" placeholder="student@example.com" required>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone Number *</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="0000000000"
+          pattern="[0-9]{10}"
+          required
+        >
+        <span class="hint">Enter a 10-digit sample phone number (digits only).</span>
+      </div>
+
+      <div class="field">
+        <label for="dob">Date of Birth *</label>
+        <input type="date" id="dob" name="dob" required>
+      </div>
+
+      <fieldset>
+        <legend>Event Category *</legend>
+        <div class="option-row">
+          <input type="radio" id="catCoding" name="category" value="coding" required>
+          <label for="catCoding">Coding Challenge</label>
+        </div>
+        <div class="option-row">
+          <input type="radio" id="catWeb" name="category" value="web-design">
+          <label for="catWeb">Web Design Sprint</label>
+        </div>
+        <div class="option-row">
+          <input type="radio" id="catQuiz" name="category" value="tech-quiz">
+          <label for="catQuiz">Tech Quiz</label>
+        </div>
+      </fieldset>
+
+      <div class="option-row">
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the event terms and conditions. *</label>
+      </div>
+
+      <div class="buttons">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+    <p style="margin-top: 20px; text-align: center;">
+      <a href="../index.html">&larr; Back to Web Development Lab</a>
+    </p>
+  </div>
+</body>
+</html>
