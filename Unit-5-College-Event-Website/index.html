@@ -3,10 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechSpark 2027 annual college tech event featuring coding challenges, web workshops, schedule, venue map, and registration details.">
+  <meta name="theme-color" content="#17325c">
   <title>TechSpark 2027 - Annual College Tech Event</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <!-- Purpose: Enhanced college event website for Unit 5 with organized HTML, CSS, and custom SVG images. -->
   <header class="site-header">
     <div class="header-inner">
@@ -28,9 +31,9 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero" id="about">
-      <img src="images/hero-banner.svg" alt="TechSpark 2027 campus event illustration" class="hero-image">
+      <img src="images/hero-banner.svg" alt="TechSpark 2027 campus event illustration" class="hero-image" width="960" height="280" decoding="async">
       <div class="hero-text">
         <span class="event-pill">Free Entry for Students &bull; Certificates Provided</span>
         <h2>Welcome to TechSpark 2027</h2>
@@ -90,9 +93,9 @@
         <table class="schedule-table">
           <thead>
             <tr>
-              <th>Time</th>
-              <th>Session</th>
-              <th>Location</th>
+              <th scope="col">Time</th>
+              <th scope="col">Session</th>
+              <th scope="col">Location</th>
             </tr>
           </thead>
           <tbody>
@@ -171,7 +174,7 @@
             <li>Free drinking water and lunch coupons are provided near the <strong>Cafeteria</strong>.</li>
           </ul>
         </div>
-        <img src="images/venue-map.svg" alt="Sample campus map showing Main Auditorium, Computer Labs, and Cafeteria" class="venue-map">
+        <img src="images/venue-map.svg" alt="Sample campus map showing Main Auditorium, Computer Labs, and Cafeteria" class="venue-map" width="640" height="280" loading="lazy" decoding="async">
       </div>
     </section>
 

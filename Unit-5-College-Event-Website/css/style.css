@@ -1,3 +1,18 @@
+/* Reusable color variables keep the theme easy to update */
+:root {
+  --navy: #17325c;
+  --navy-hover: #244a85;
+  --amber: #f59e0b;
+  --amber-hover: #fbbf24;
+  --bg: #f3f6fb;
+  --surface: #ffffff;
+  --surface-soft: #eef3f9;
+  --surface-alt: #f8fafc;
+  --border: #cbd5e1;
+  --text: #1c2738;
+  --muted: #334e68;
+}
+
 /* Keep padding and borders inside declared element widths */
 * {
   box-sizing: border-box;
@@ -11,16 +26,38 @@ body {
   font-family: "Segoe UI", Arial, sans-serif;
   margin: 0;
   padding: 0;
-  background-color: #f3f6fb;
-  color: #1c2738;
+  background-color: var(--bg);
+  color: var(--text);
   line-height: 1.6;
 }
 
+/* Accessible skip link appears only when focused with a keyboard */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: var(--amber);
+  color: var(--navy);
+  font-weight: bold;
+  padding: 10px 16px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 12px;
+  top: 12px;
+  border-radius: 6px;
+}
+
+section[id] {
+  scroll-margin-top: 16px;
+}
+
 .site-header {
-  background-color: #17325c;
-  color: #ffffff;
+  background-color: var(--navy);
+  color: var(--surface);
   padding: 16px 20px;
-  border-bottom: 4px solid #f59e0b;
+  border-bottom: 4px solid var(--amber);
 }
 
 .header-inner {
@@ -272,11 +309,11 @@ main {
   background-color: #d97706;
 }
 
-.mentor-role {
+.mentor-card .mentor-role {
   font-size: 0.88rem;
   font-weight: bold;
   color: #486581;
-  margin-bottom: 8px !important;
+  margin-bottom: 8px;
 }
 
 .table-wrapper {
@@ -358,8 +395,17 @@ main {
 .faq-item summary {
   cursor: pointer;
   font-weight: bold;
-  color: #17325c;
+  color: var(--navy);
   min-height: 28px;
+}
+
+.faq-item summary:focus-visible,
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible,
+.site-nav a:focus-visible,
+.practical-btn:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 2px;
 }
 
 .faq-item p {
@@ -536,5 +582,37 @@ main {
   .schedule-table td {
     padding: 8px 10px;
     font-size: 0.92rem;
+  }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}
+
+/* Clean print layout for printing the event schedule */
+@media print {
+  .site-nav,
+  .hero-actions,
+  #practicals,
+  .skip-link {
+    display: none;
+  }
+
+  body {
+    background-color: #ffffff;
+  }
+
+  .hero,
+  .content-section {
+    box-shadow: none;
+    border-color: #999999;
+    break-inside: avoid;
   }
 }
