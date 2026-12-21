@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Purpose: Small college event website organized into HTML, CSS, and SVG images for GitHub Pages deployment. -->
+  <!-- Purpose: Enhanced college event website for Unit 5 with organized HTML, CSS, and custom SVG images. -->
   <header class="site-header">
     <div class="header-inner">
       <div class="brand">
@@ -19,9 +19,11 @@
       </div>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
+        <a href="#tracks">Tracks</a>
         <a href="#schedule">Schedule</a>
+        <a href="#venue">Venue</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
-        <a href="#practicals">Practicals</a>
       </nav>
     </div>
   </header>
@@ -30,11 +32,18 @@
     <section class="hero" id="about">
       <img src="images/hero-banner.svg" alt="TechSpark 2027 campus event illustration" class="hero-image">
       <div class="hero-text">
+        <span class="event-pill">Free Entry for Students &bull; Certificates Provided</span>
         <h2>Welcome to TechSpark 2027</h2>
         <p>
           Join students, mentors, and tech enthusiasts for a full day of beginner-friendly
-          workshops, coding challenges, and project showcases.
+          workshops, coding challenges, web design sprints, and project showcases.
         </p>
+
+        <div class="hero-actions">
+          <a href="../Unit-2-Event-Registration/index.html" class="btn-primary">Register Now</a>
+          <a href="#schedule" class="btn-secondary">View Schedule</a>
+        </div>
+
         <div class="event-details">
           <div class="detail-item">
             <strong>Date</strong>
@@ -49,6 +58,28 @@
             <span>Main Auditorium, Sample Engineering College</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="tracks">
+      <h2>Event Tracks &amp; Highlights</h2>
+      <p>Pick a track that matches your interest. Beginners from all semesters are welcome.</p>
+      <div class="tracks-grid">
+        <article class="track-card">
+          <span class="track-badge">Track 1</span>
+          <h3>Coding Challenge</h3>
+          <p>Solve beginner-friendly logic and problem-solving puzzles in C or Python to win prizes.</p>
+        </article>
+        <article class="track-card">
+          <span class="track-badge">Track 2</span>
+          <h3>Web Design Sprint</h3>
+          <p>Build a clean, responsive webpage using plain HTML and CSS within a 90-minute round.</p>
+        </article>
+        <article class="track-card">
+          <span class="track-badge">Track 3</span>
+          <h3>Tech Quiz &amp; Showcase</h3>
+          <p>Test your computer science basics and present mini semester projects to faculty mentors.</p>
+        </article>
       </div>
     </section>
 
@@ -100,30 +131,96 @@
       </div>
     </section>
 
+    <section class="content-section" id="mentors">
+      <h2>Speakers &amp; Mentors</h2>
+      <p>Sample faculty guides and student volunteers coordinating this year's sessions.</p>
+      <div class="mentors-grid">
+        <div class="mentor-card">
+          <div class="avatar" aria-hidden="true">AM</div>
+          <h3>Dr. A. Mentor</h3>
+          <p class="mentor-role">Faculty Coordinator</p>
+          <p>Opening keynote speaker covering web basics and careers in CS.</p>
+        </div>
+        <div class="mentor-card">
+          <div class="avatar avatar-alt" aria-hidden="true">PG</div>
+          <h3>Prof. P. Guide</h3>
+          <p class="mentor-role">Workshop Lead</p>
+          <p>Leads the hands-on HTML5 and responsive CSS session in Lab 1.</p>
+        </div>
+        <div class="mentor-card">
+          <div class="avatar avatar-warm" aria-hidden="true">SL</div>
+          <h3>Student Lead</h3>
+          <p class="mentor-role">Event Volunteer</p>
+          <p>Hosts the afternoon coding challenge, quiz, and prize ceremony.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="venue">
+      <h2>Venue &amp; Campus Map</h2>
+      <div class="venue-layout">
+        <div class="venue-info">
+          <h3>Main Auditorium, Block A</h3>
+          <p>
+            Sample Engineering College<br>
+            Example City, India
+          </p>
+          <ul class="venue-list">
+            <li>Enter through the <strong>Main Gate</strong> and follow signs to Block A.</li>
+            <li>Workshops run in <strong>Lab 1 &amp; Lab 2</strong> across the main road.</li>
+            <li>Free drinking water and lunch coupons are provided near the <strong>Cafeteria</strong>.</li>
+          </ul>
+        </div>
+        <img src="images/venue-map.svg" alt="Sample campus map showing Main Auditorium, Computer Labs, and Cafeteria" class="venue-map">
+      </div>
+    </section>
+
+    <section class="content-section" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Who can participate in TechSpark 2027?</summary>
+          <p>Students from any semester or branch can join. All tracks are designed to be beginner-friendly.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need to bring my own laptop?</summary>
+          <p>Desktop computers are available in Labs 1 and 2, though you are welcome to bring your own laptop for workshops.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is there any registration fee?</summary>
+          <p>No. This sample college event is free for all students, and participants receive a digital certificate.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I register?</summary>
+          <p>Use the <a href="../Unit-2-Event-Registration/index.html">Unit 2 Event Registration form</a> linked at the top of this page.</p>
+        </details>
+      </div>
+    </section>
+
     <section class="content-section" id="practicals">
       <h2>Other Lab Practicals (Set B)</h2>
       <p>
-        Explore Practicals 1 to 4 from Web Development Laboratory
-        (<code>RU-100-01-00002-V2</code>), hosted in this same repository.
+        Explore Units 1 to 4 from Web Development Laboratory
+        (<code>RU-100-01-00002-V2</code>), organized in this same repository.
       </p>
       <div class="practicals-grid">
         <article class="practical-card">
-          <h3>Practical 1 &ndash; Travel Page</h3>
+          <h3>Unit 1 &ndash; Travel Page</h3>
           <p>Simple HTML5 travel information page about Jaipur, Rajasthan.</p>
           <a href="../Unit-1-Travel-Information/index.html" class="practical-btn">Open Unit 1</a>
         </article>
         <article class="practical-card">
-          <h3>Practical 2 &ndash; Registration Form</h3>
+          <h3>Unit 2 &ndash; Registration Form</h3>
           <p>Online event registration form with HTML5 validation and controls.</p>
           <a href="../Unit-2-Event-Registration/index.html" class="practical-btn">Open Unit 2</a>
         </article>
         <article class="practical-card">
-          <h3>Practical 3 &ndash; Course Page</h3>
+          <h3>Unit 3 &ndash; Course Page</h3>
           <p>Responsive college course page built with external CSS Grid.</p>
           <a href="../Unit-3-Responsive-Course-Page/index.html" class="practical-btn">Open Unit 3</a>
         </article>
         <article class="practical-card">
-          <h3>Practical 4 &ndash; Simple Calculator</h3>
+          <h3>Unit 4 &ndash; Simple Calculator</h3>
           <p>Interactive calculator using separate JS functions and <code>addEventListener()</code>.</p>
           <a href="../Unit-4-Interactive-Calculator/index.html" class="practical-btn">Open Unit 4</a>
         </article>
@@ -151,7 +248,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2027 TechSpark College Event (Sample Website for Web Development Lab Practical 5).</p>
+    <p>&copy; 2027 TechSpark College Event (Sample Website for Web Development Lab Unit 5).</p>
     <p><a href="#about">Back to top</a> &bull; <a href="../index.html">Back to Web Development Lab</a></p>
   </footer>
 </body>
