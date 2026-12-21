@@ -1,0 +1,168 @@
+/* Keep padding and borders inside declared element widths */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f3f6fb;
+  color: #1c2738;
+}
+
+.wrap {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.lab-header {
+  background-color: #17325c;
+  color: #ffffff;
+  padding: 36px 0 32px;
+}
+
+.course-tag {
+  display: inline-block;
+  margin: 0 0 10px 0;
+  padding: 4px 10px;
+  background-color: #f59e0b;
+  color: #17325c;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.lab-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+
+.student-info {
+  margin: 0;
+  color: #d9e2ec;
+  font-size: 1rem;
+}
+
+main.wrap {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+.section-title {
+  margin: 0 0 4px 0;
+  color: #17325c;
+  font-size: 1.5rem;
+}
+
+.section-subtitle {
+  margin: 0 0 20px 0;
+  color: #486581;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 22px;
+  text-decoration: none;
+  color: #1c2738;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.card:hover,
+.card:focus-visible {
+  border-color: #17325c;
+  background-color: #f8fbff;
+}
+
+.card-featured {
+  grid-column: 1 / -1;
+  border-width: 2px;
+  border-color: #17325c;
+}
+
+.unit-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #17325c;
+  background-color: #e6eef8;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.badge-live {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.card h3 {
+  margin: 0 0 8px 0;
+  color: #17325c;
+  font-size: 1.25rem;
+}
+
+.card p {
+  margin: 0 0 16px 0;
+  color: #334e68;
+}
+
+.card-cta {
+  font-weight: bold;
+  color: #17325c;
+}
+
+.lab-footer {
+  background-color: #e2e8f0;
+  color: #334e68;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+
+.lab-footer p {
+  margin: 4px 0;
+}
+
+.lab-footer a {
+  color: #17325c;
+  font-weight: bold;
+}
+
+/* Single column layout on phones */
+@media (max-width: 680px) {
+  .wrap {
+    padding: 0 14px;
+  }
+
+  .lab-header {
+    padding: 26px 0 22px;
+  }
+
+  .lab-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+}
